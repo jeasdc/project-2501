@@ -4,3 +4,5 @@
 Que bueno que será...
 
 ## Instalación
+
+Solo en IOS
